@@ -10,7 +10,7 @@
 </ul>
 <h2>개발 문서</h2>
 <ul>
-  <li><a href="">코드 컨벤션</a></li>
+  <li><a href="https://github.com/scseong/til-motivation-project/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">코드 컨벤션</a></li>
   <li><a href="https://github.com/scseong/til-motivation-project/wiki/%EA%B9%83-%EC%A0%84%EB%9E%B5">깃 전략</a></li>
   <li><a href="https://github.com/scseong/til-motivation-project/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4">역할 분담</a></li>
 </ul>
